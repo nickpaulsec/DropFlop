@@ -6,7 +6,7 @@ import cmd
 import json
 
 #API KEY to access Dropbox
-apiKey = "drxEmLRljpAAAAAAAAAADQfl_issiL1iWeiaLuHhdkwXsIhSkzEhDhoNkZJp3ev2"
+apiKey = "2"
 banner = """
  ______   ______    _______  _______         _______  ___      _______  _______ 
 |      | |    _ |  |       ||       |       |       ||   |    |       ||       |
@@ -24,7 +24,6 @@ activeAgents = []
 completedTasks = {}
 interactedAgent = ""
 
-# Check if agent is online -----WORK IN PROGRESS
 def isInsideTimeline(agent):
     return True
 
@@ -164,7 +163,7 @@ def changeInteractedAgent(agent):
 
 class Input(cmd.Cmd):
     AGENTS = activeAgents
-    prompt = "DROFLOP#> "
+    prompt = "DROPFLOP#> "
 
     def do_agents(self, s):
         listAgents()

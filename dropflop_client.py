@@ -14,7 +14,7 @@ import subprocess
 import uuid
 import sys
 
-apiKey = "drxEmLRljpAAAAAAAAAADQfl_issiL1iWeiaLuHhdkwXsIhSkzEhDhoNkZJp3ev2"
+apiKey = {}
 # Create a dropbox object
 dbx = dropbox.Dropbox(apiKey)
 agentName = ""
