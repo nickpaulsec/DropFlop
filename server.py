@@ -6,7 +6,7 @@ import cmd
 import json
 
 #API KEY to access Dropbox
-apiKey = "2"
+
 banner = """
  ______   ______    _______  _______         _______  ___      _______  _______ 
 |      | |    _ |  |       ||       |       |       ||   |    |       ||       |
@@ -18,7 +18,7 @@ banner = """
          """
 
 # Create dropbox object
-dbx = dropbox.Dropbox(apiKey)
+dbx = dropbox.Dropbox("dpkey")
 offlineAgents = []
 activeAgents = []
 completedTasks = {}

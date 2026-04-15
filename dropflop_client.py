@@ -14,9 +14,9 @@ import subprocess
 import uuid
 import sys
 
-apiKey = {}
+
 # Create a dropbox object
-dbx = dropbox.Dropbox(apiKey)
+dbx = dropbox.Dropbox("dpkey")
 agentName = ""
 tasks = {}
 keyloggerStarted = False
